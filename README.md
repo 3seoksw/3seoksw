@@ -30,10 +30,10 @@ WooSeok = {
 ```
 
 <p align="center">
-    <img src="http://openweathermap.org/img/wn/50n@2x.png"/>
-    <p align="center">In Ottawa, it is currently <b><i>mist</i></b><br>
+    <img src="http://openweathermap.org/img/wn/09d@2x.png"/>
+    <p align="center">In Ottawa, it is currently <b><i>drizzle</i></b><br>
     with a temperature of</p>
-    <div align="center" style="font-size: 25px"><b>8.08°C</b></div>
+    <div align="center" style="font-size: 25px"><b>10.86°C</b></div>
 </p>
 
 <h2>Currently Studying...</h2>
@@ -57,4 +57,4 @@ WooSeok = {
 
 ---
 <p align="center">This README.md file is updated every <b>3</b> hours.</p>
-<p align="center">As of, Saturday, 5 December, 23:39 GMT-5.</p>
+<p align="center">As of, Sunday, 6 December, 09:48 GMT-5.</p>
